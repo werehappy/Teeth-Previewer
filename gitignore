@@ -1,0 +1,29 @@
+# Build outputs
+build/
+dist/
+*.spec.bak
+
+# Config (user-specific)
+teeth_viewer_config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+# Temp files created by the app
+/tmp/tv_slicer_*.py
+/tmp/tooth_*.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
